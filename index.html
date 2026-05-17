@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>Wifaq | Privacy Policy & Terms</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+      padding: 0;
+      color: #333;
+      line-height: 1.8;
+    }
+
+    header {
+      background: #1e293b;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 26px;
+    }
+
+    nav {
+      background: #0f172a;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 12px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    nav a.active {
+      border-bottom: 2px solid #38bdf8;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      color: #1e293b;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 8px;
+    }
+
+    h3 {
+      margin-top: 25px;
+      color: #334155;
+    }
+
+    .date {
+      color: #64748b;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #64748b;
+    }
+
+    .page {
+      display: none;
+    }
+
+    .page.active {
+      display: block;
+    }
+  </style>
+
+  <script>
+    function showPage(pageId, link) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById(pageId).classList.add('active');
+
+      document.querySelectorAll('nav a').forEach(a => a.classList.remove('active'));
+      link.classList.add('active');
+    }
+  </script>
+</head>
+
+<body>
+
+<header>
+  <h1>Wifaq</h1>
+  <p>منصة التعارف الجاد بنية الزواج</p>
+</header>
+
+<nav>
+  <a class="active" onclick="showPage('privacy', this)">سياسة الخصوصية</a>
+  <a onclick="showPage('terms', this)">الشروط والأحكام</a>
+</nav>
+
+<div class="container">
+
+  <!-- Privacy Policy -->
+  <div id="privacy" class="page active">
+    <h2>سياسة الخصوصية</h2>
+    <div class="date">آخر تحديث: 29 يناير 2026</div>
+
+    <p>
+      في <strong>Wifaq</strong>، نولي خصوصية المستخدمين أهمية قصوى، ونلتزم بحماية
+      البيانات الشخصية التي يتم مشاركتها عند استخدام التطبيق.
+    </p>
+
+    <h3>1. المعلومات التي نقوم بجمعها</h3>
+    <ul>
+      <li>المعلومات التي يقدمها المستخدم عند إنشاء الحساب.</li>
+      <li>معلومات التفاعل داخل التطبيق.</li>
+      <li>بيانات تقنية عامة لتحسين الأداء.</li>
+    </ul>
+
+    <h3>2. استخدام المعلومات</h3>
+    <ul>
+      <li>إدارة الحساب وتقديم الخدمة.</li>
+      <li>تحسين تجربة المستخدم.</li>
+      <li>ضمان الجدية والالتزام داخل المنصة.</li>
+    </ul>
+
+    <h3>3. مشاركة البيانات</h3>
+    <p>
+      لا نقوم ببيع أو مشاركة بيانات المستخدمين مع أي طرف ثالث،
+      إلا في حال وجود التزام قانوني.
+    </p>
+
+    <h3>4. حماية البيانات</h3>
+    <p>
+      نستخدم إجراءات أمنية مناسبة لحماية البيانات من الوصول غير المصرح به.
+    </p>
+
+    <h3>5. حقوق المستخدم</h3>
+    <ul>
+      <li>طلب تعديل أو حذف الحساب.</li>
+      <li>إيقاف استخدام التطبيق في أي وقت.</li>
+    </ul>
+  </div>
+
+  <!-- Terms -->
+  <div id="terms" class="page">
+    <h2>الشروط والأحكام</h2>
+    <div class="date">آخر تحديث: 29 يناير 2026</div>
+
+    <h3>1. هدف المنصة</h3>
+    <p>
+      Wifaq منصة تهدف إلى تسهيل التعارف الجاد بنية الزواج،
+      في بيئة قائمة على الاحترام والوضوح.
+    </p>
+
+    <h3>2. شروط الاستخدام</h3>
+    <ul>
+      <li>يجب أن يكون عمر المستخدم 18 عامًا أو أكثر.</li>
+      <li>تقديم معلومات صحيحة ودقيقة.</li>
+    </ul>
+
+    <h3>3. السلوك الممنوع</h3>
+    <ul>
+      <li>إنشاء حسابات وهمية.</li>
+      <li>نشر محتوى مسيء أو غير لائق.</li>
+      <li>أي استخدام يخالف هدف المنصة.</li>
+    </ul>
+
+    <h3>4. المحاسبة</h3>
+    <p>
+      يحق لإدارة Wifaq تعليق أو حذف أي حساب مخالف دون إشعار مسبق.
+    </p>
+
+    <h3>5. المسؤولية</h3>
+    <p>
+      المنصة لا تتحمل مسؤولية أي تصرفات خارج إطار التطبيق.
+    </p>
+
+    <h3>6. التعديلات</h3>
+    <p>
+      تحتفظ Wifaq بحق تعديل الشروط في أي وقت.
+    </p>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Wifaq – جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
